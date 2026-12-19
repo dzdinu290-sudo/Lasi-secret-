@@ -1,9 +1,4 @@
 {
-  "format": "NEXA-SECURE",
-  "version": 1,
-  "algorithm": "aes-256-gcm",
-  "salt": "rnvJnEcvddZT3LLnwRGk6L74cF1ZVcgmv7Ekka/L4QM=",
-  "iv": "VMFKp2irWhvyhYaF",
-  "tag": "Bxv9lLDYHeLT6g/sTfe2VA==",
-  "data": "O0odvbpyGe1qwGR0j85tBDHj6H4+jwQIHm9P9Vh7ZyuqBzEP6e4="
+  "active": true,
+  "code": "QLM-BASE-2026"
 }
